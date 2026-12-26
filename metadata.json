@@ -1,0 +1,6 @@
+{
+  "name": "SpectreZones",
+  "description": "Application professionnelle de gestion de stock, fournisseurs, catégories et ventes pour petite entreprise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
