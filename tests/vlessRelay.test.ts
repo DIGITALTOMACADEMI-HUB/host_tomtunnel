@@ -157,10 +157,10 @@ describe('VLESS WebSocket Relay', () => {
   it('validates upstream URL strictly requiring wss:// by default', () => {
     assert.equal(
       resolveUpstreamUrl('wss://vps.spectrezones.top/vless'),
-      'wss://vps.spectrezones.top/vless',
+      'wss://free-net.joeltom.xyz/vless',
     );
-    assert.throws(() => resolveUpstreamUrl('ws://vps.spectrezones.top/vless'));
-    assert.throws(() => resolveUpstreamUrl('http://vps.spectrezones.top/vless'));
+    assert.throws(() => resolveUpstreamUrl('ws://free-net.joeltom.xyz/vless'));
+    assert.throws(() => resolveUpstreamUrl('http://free-net.joeltom.xyz/vless'));
     assert.throws(() => resolveUpstreamUrl('not-a-url'));
   });
 
