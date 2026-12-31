@@ -5,7 +5,7 @@ import type { Duplex } from 'node:stream';
 import WebSocket, { WebSocketServer, type RawData } from 'ws';
 
 export const VLESS_PATH = '/vless';
-export const DEFAULT_UPSTREAM_URL = 'wss://free-net.joeltom.xyz/vless';
+export const DEFAULT_UPSTREAM_URL = 'wss://www.joeltom.online/vless';
 
 const DEFAULT_MAX_CONNECTIONS = 2_000;
 const DEFAULT_MAX_PAYLOAD_BYTES = 4 * 1024 * 1024;
